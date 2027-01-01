@@ -4,15 +4,17 @@
 
 ## Problem
 
-Given an integer array `nums`, return `true` if any value appears  **at least twice**  in the array, and return `false` if every element is distinct.
+Given an integer array `nums`, return `true` if any value appears **at least twice** in the array, and return `false` if every element is distinct.
 
  
 
+Original
+Java
  **Example 1:** 
 
- **Input:**  nums = [1,2,3,1]
+ **Input:** nums = [1,2,3,1]
 
- **Output:**  true
+ **Output:** true
 
  **Explanation:** 
 
@@ -20,9 +22,9 @@ The element 1 occurs at the indices 0 and 3.
 
  **Example 2:** 
 
- **Input:**  nums = [1,2,3,4]
+ **Input:** nums = [1,2,3,4]
 
- **Output:**  false
+ **Output:** false
 
  **Explanation:** 
 
@@ -30,23 +32,23 @@ All elements are distinct.
 
  **Example 3:** 
 
- **Input:**  nums = [1,1,1,3,3,4,3,2,4,2]
+ **Input:** nums = [1,1,1,3,3,4,3,2,4,2]
 
- **Output:**  true
+ **Output:** true
 
  
 
  **Constraints:** 
 
-- 1 <= nums.length <= 105
-- -109 <= nums[i] <= 109
+- `1 <= nums.length <= 105`
+- `-109 <= nums[i] <= 109`
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 18 ms (beats 77.85%)  
-**Memory:** 107.9 MB (beats 53.55%)  
-**Submitted:** 2026-11-08T12:34:46.311Z  
+**Runtime:** 19 ms (beats 55.56%)  
+**Memory:** 107.8 MB (beats 41.86%)  
+**Submitted:** 2027-01-01T15:32:13.190Z  
 
 ```java
 class Solution {
